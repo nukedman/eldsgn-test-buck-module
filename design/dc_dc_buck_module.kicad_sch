@@ -2,7 +2,7 @@
 	(version 20250114)
 	(generator "eeschema")
 	(generator_version "9.0")
-	(uuid "00000000-0000-0000-0000-000000000000")
+	(uuid "08657b2b-3342-46ee-abb1-fe671b776c43")
 	(paper "A4")
 	(title_block
 		(title "dc_dc_buck_module")
@@ -588,7 +588,7 @@
 		)
 		(instances
 			(project ""
-				(path "/00000000-0000-0000-0000-000000000000"
+				(path "/08657b2b-3342-46ee-abb1-fe671b776c43"
 					(reference "R1")
 					(unit 1)
 				)
@@ -667,7 +667,7 @@
 		)
 		(instances
 			(project ""
-				(path "/00000000-0000-0000-0000-000000000000"
+				(path "/08657b2b-3342-46ee-abb1-fe671b776c43"
 					(reference "C1")
 					(unit 1)
 				)
@@ -752,7 +752,7 @@
 		)
 		(instances
 			(project ""
-				(path "/00000000-0000-0000-0000-000000000000"
+				(path "/08657b2b-3342-46ee-abb1-fe671b776c43"
 					(reference "#PWR01")
 					(unit 1)
 				)
@@ -837,7 +837,7 @@
 		)
 		(instances
 			(project ""
-				(path "/00000000-0000-0000-0000-000000000000"
+				(path "/08657b2b-3342-46ee-abb1-fe671b776c43"
 					(reference "#PWR02")
 					(unit 1)
 				)
